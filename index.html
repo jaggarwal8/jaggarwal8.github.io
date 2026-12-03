@@ -1,0 +1,1439 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>电影天堂_全线观看免费电影_高清原创影视平台</title>
+<meta name="description" content="电影天堂是深耕影视内容生态的原创视频品牌，提供全线观看免费电影的高清正版内容，汇聚专业创作者与社区用户，打造值得信赖的影视平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e12'/%3E%3Cpath d='M22 18l26 14-26 14z' fill='%23ff2d55'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0d0d11;
+  --bg-2:#141419;
+  --bg-3:#1b1b22;
+  --line:#2a2a33;
+  --txt:#f2f2f5;
+  --txt-2:#a9a9b6;
+  --accent:#ff2d55;
+  --accent-2:#00e5a0;
+  --accent-3:#ffb020;
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  background:var(--bg);
+  color:var(--txt);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- 吸顶：公告条 + 页头 ---------- */
+.sticky-top{position:sticky;top:0;z-index:80}
+.notice-bar{
+  background:linear-gradient(90deg,#ff2d55,#ff6b3d 55%,#ffb020);
+  color:#12060a;
+  font-size:13px;
+  font-weight:600;
+  display:flex;align-items:center;gap:12px;
+  padding:8px 22px;
+  overflow:hidden;
+}
+.notice-bar .nb-tag{
+  background:#12060a;color:#fff;font-size:11px;letter-spacing:.08em;
+  padding:2px 8px;border-radius:999px;flex-shrink:0;
+}
+.notice-track{display:flex;gap:44px;white-space:nowrap;animation:slide 26s linear infinite}
+.notice-track span{display:inline-flex;align-items:center;gap:6px}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.notice-track{animation:none}}
+
+.site-header{
+  background:rgba(13,13,17,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.hd-inner{
+  display:flex;align-items:center;gap:22px;
+  height:64px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,#ff2d55,#ff6b3d);
+  display:grid;place-items:center;
+  box-shadow:0 0 0 1px rgba(255,45,85,.35),0 6px 18px -6px rgba(255,45,85,.7);
+}
+.brand-mark svg{width:16px;height:16px}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:.02em}
+.brand-name small{display:block;font-size:10px;font-weight:500;color:var(--txt-2);letter-spacing:.18em}
+.nav{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+.nav a{
+  font-size:14px;color:var(--txt-2);padding:7px 11px;border-radius:8px;
+  transition:.18s;
+}
+.nav a:hover{color:var(--txt);background:var(--bg-3)}
+.hd-tools{display:flex;align-items:center;gap:10px;margin-left:auto}
+.search-box{
+  display:flex;align-items:center;gap:7px;
+  background:var(--bg-3);border:1px solid var(--line);
+  border-radius:10px;padding:7px 11px;min-width:190px;
+}
+.search-box input{
+  background:none;border:none;outline:none;color:var(--txt);
+  font-size:13px;width:100%;
+}
+.search-box input::placeholder{color:#6b6b7a}
+.search-box svg{width:15px;height:15px;fill:var(--txt-2);flex-shrink:0}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:10px;font-size:14px;font-weight:600;padding:9px 18px;
+  transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ff4a6b;transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--line);color:var(--txt)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-sm{padding:6px 13px;font-size:12.5px;border-radius:8px}
+.burger{display:none;width:40px;height:40px;border-radius:9px;border:1px solid var(--line);place-items:center}
+.burger span{display:block;width:17px;height:2px;background:var(--txt);margin:3px 0;transition:.2s}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:var(--bg-2);padding:12px 22px 18px}
+.mobile-panel.open{display:block}
+.mobile-panel nav{display:grid;gap:2px;margin-bottom:12px}
+.mobile-panel nav a{padding:10px 12px;border-radius:8px;font-size:14.5px;color:var(--txt-2)}
+.mobile-panel nav a:hover{background:var(--bg-3);color:var(--txt)}
+@media(max-width:920px){
+  .nav{display:none}
+  .search-box{display:none}
+  .burger{display:grid}
+  .hd-tools .btn-ghost{display:none}
+}
+/* 搜索反馈条 */
+.search-feedback{
+  display:none;font-size:13px;color:var(--accent-2);
+  padding:8px 22px;background:rgba(0,229,160,.08);
+  border-bottom:1px solid rgba(0,229,160,.22);
+}
+.search-feedback.show{display:block}
+
+/* ---------- HERO (居中大标题 + 宽幅主视觉) ---------- */
+.hero{
+  position:relative;
+  padding:72px 0 54px;
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(620px 340px at 50% -8%,rgba(255,45,85,.22),transparent 70%);
+  pointer-events:none;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--accent);
+  border:1px solid rgba(255,45,85,.4);background:rgba(255,45,85,.09);
+  padding:5px 13px;border-radius:999px;margin-bottom:22px;
+}
+.hero h1{
+  font-size:clamp(30px,5.4vw,58px);
+  line-height:1.16;letter-spacing:-.02em;font-weight:900;
+  text-align:center;max-width:900px;margin:0 auto;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,#ff2d55,#ff8a3d 60%,#ffb020);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-sub{
+  text-align:center;max-width:720px;margin:20px auto 0;
+  color:var(--txt-2);font-size:16px;
+}
+.hero-visual{
+  margin:40px auto 0;max-width:1000px;position:relative;
+  border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);
+  box-shadow:0 40px 90px -50px rgba(255,45,85,.7);
+  aspect-ratio:16/7;
+  background:var(--bg-2);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-visual .hv-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(10,10,14,.92) 0%,rgba(10,10,14,.15) 48%,transparent 72%);
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:26px 30px;gap:6px;
+}
+.hv-overlay .hv-badge{
+  display:inline-flex;align-items:center;gap:6px;align-self:flex-start;
+  background:var(--accent);color:#fff;font-size:11.5px;font-weight:700;
+  padding:4px 10px;border-radius:6px;letter-spacing:.06em;margin-bottom:4px;
+}
+.hv-overlay strong{font-size:clamp(17px,2.4vw,24px);font-weight:800}
+.hv-overlay p{color:#d7d7e0;font-size:13.5px;max-width:560px}
+.hero-cta{display:flex;gap:12px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;max-width:840px;margin:36px auto 0;
+}
+.hero-stats div{background:var(--bg-2);padding:20px 16px;text-align:center}
+.hero-stats b{display:block;font-size:clamp(20px,3vw,28px);font-weight:900;color:var(--accent)}
+.hero-stats span{font-size:12.5px;color:var(--txt-2)}
+
+/* ---------- 通用 section ---------- */
+.section{padding:64px 0;border-bottom:1px solid var(--line)}
+.section:last-of-type{border-bottom:none}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,3vw,32px);font-weight:900;letter-spacing:-.01em;line-height:1.25}
+.sec-head h2 span{color:var(--accent)}
+.sec-head p{color:var(--txt-2);font-size:14px;max-width:520px;margin-top:6px}
+.sec-kicker{
+  display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.16em;
+  color:var(--accent-2);margin-bottom:8px;
+}
+
+/* 企业简介 */
+.intro-panel{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:34px;
+  background:linear-gradient(160deg,var(--bg-2),var(--bg-3));
+  border:1px solid var(--line);border-radius:18px;padding:34px;
+}
+.intro-panel h3{font-size:19px;font-weight:800;margin-bottom:12px}
+.intro-panel p{color:var(--txt-2);font-size:14.5px}
+.intro-list{display:grid;gap:12px}
+.intro-list li{
+  display:flex;gap:11px;align-items:flex-start;
+  background:rgba(255,255,255,.03);border:1px solid var(--line);
+  border-radius:11px;padding:13px 15px;font-size:13.5px;color:var(--txt-2);
+}
+.intro-list b{color:var(--txt)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex-shrink:0;margin-top:7px}
+.dot.g{background:var(--accent-2)}
+.dot.o{background:var(--accent-3)}
+
+/* ---------- 焦点 + 视频列表 ---------- */
+.focus-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}
+.focus-card{
+  position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  background:var(--bg-2);aspect-ratio:16/10;
+}
+.focus-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.focus-card:hover img{transform:scale(1.05)}
+.focus-card .fc-body{
+  position:absolute;inset:auto 0 0 0;padding:22px;
+  background:linear-gradient(to top,rgba(8,8,12,.96),rgba(8,8,12,.45) 65%,transparent);
+}
+.fc-tags{display:flex;gap:7px;margin-bottom:9px;flex-wrap:wrap}
+.tag{
+  font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;
+  background:rgba(255,45,85,.16);color:#ff7089;border:1px solid rgba(255,45,85,.3);
+}
+.tag.g{background:rgba(0,229,160,.12);color:var(--accent-2);border-color:rgba(0,229,160,.3)}
+.tag.o{background:rgba(255,176,32,.12);color:var(--accent-3);border-color:rgba(255,176,32,.3)}
+.focus-card h3{font-size:19px;font-weight:800;line-height:1.4}
+.focus-card p{font-size:13px;color:#c9c9d6;margin-top:6px}
+.meta-row{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:var(--txt-2);margin-top:10px;
+}
+.meta-row b{color:var(--txt);font-weight:600}
+
+.vlist{display:grid;gap:12px}
+.vitem{
+  display:grid;grid-template-columns:58px minmax(0,1fr) auto;
+  gap:15px;align-items:center;
+  background:var(--bg-2);border:1px solid var(--line);
+  border-radius:13px;padding:14px 16px;transition:.2s;
+}
+.vitem:hover{border-color:rgba(255,45,85,.5);transform:translateX(3px)}
+.vnum{
+  font-size:22px;font-weight:900;color:transparent;
+  -webkit-text-stroke:1px #4a4a58;text-align:center;line-height:1;
+}
+.vitem:nth-child(1) .vnum{-webkit-text-stroke-color:var(--accent)}
+.vitem:nth-child(2) .vnum{-webkit-text-stroke-color:var(--accent-3)}
+.vitem:nth-child(3) .vnum{-webkit-text-stroke-color:var(--accent-2)}
+.vitem h3{font-size:15px;font-weight:700;line-height:1.45}
+.vitem p{font-size:12.5px;color:var(--txt-2);margin-top:3px;
+  display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.vitem .vm{display:flex;gap:12px;font-size:11.5px;color:#7d7d8f;margin-top:6px;flex-wrap:wrap}
+.v-actions{display:flex;gap:6px}
+.icon-btn{
+  width:32px;height:32px;border-radius:8px;border:1px solid var(--line);
+  display:grid;place-items:center;transition:.18s;background:var(--bg-3);
+}
+.icon-btn svg{width:15px;height:15px;fill:var(--txt-2);transition:.18s}
+.icon-btn:hover{border-color:var(--accent)}
+.icon-btn:hover svg{fill:var(--accent)}
+.icon-btn.liked{border-color:var(--accent);background:rgba(255,45,85,.14)}
+.icon-btn.liked svg{fill:var(--accent)}
+.icon-btn.saved svg{fill:var(--accent-3)}
+
+/* ---------- 深度解析 长文 ---------- */
+.analysis{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:18px;
+  padding:38px;
+}
+.analysis h3{font-size:18px;font-weight:800;margin:26px 0 10px;color:var(--txt);
+  display:flex;align-items:center;gap:9px}
+.analysis h3::before{content:"";width:4px;height:17px;border-radius:2px;background:var(--accent)}
+.analysis h3:first-child{margin-top:0}
+.analysis p{font-size:14.5px;color:var(--txt-2);margin-bottom:12px}
+.analysis strong{color:var(--txt);font-weight:700}
+.pull{
+  border-left:3px solid var(--accent);background:rgba(255,45,85,.07);
+  padding:14px 18px;border-radius:0 10px 10px 0;margin:18px 0;
+  font-size:14px;color:#dcdce6;
+}
+.split-figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.split-figs figure{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.split-figs img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.split-figs figcaption{font-size:12px;color:var(--txt-2);padding:8px 11px;background:var(--bg-3)}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic-card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:16px;
+  padding:22px;display:flex;flex-direction:column;gap:12px;transition:.22s;
+}
+.topic-card:hover{border-color:rgba(255,45,85,.45);transform:translateY(-4px)}
+.tc-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.status{
+  font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;
+  background:rgba(0,229,160,.12);color:var(--accent-2);
+}
+.status.warm{background:rgba(255,176,32,.14);color:var(--accent-3)}
+.topic-card h3{font-size:17px;font-weight:800;line-height:1.4}
+.topic-card > p{font-size:13px;color:var(--txt-2)}
+.tc-list{display:grid;gap:8px;margin-top:2px}
+.tc-list li{font-size:12.5px;color:var(--txt-2);display:flex;gap:8px;align-items:flex-start}
+.tc-list li::before{content:"›";color:var(--accent);font-weight:800}
+
+/* ---------- 作者矩阵（双列简介） ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author-card{
+  display:grid;grid-template-columns:56px minmax(0,1fr);
+  gap:16px;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:15px;padding:20px;transition:.22s;
+}
+.author-card:hover{border-color:rgba(0,229,160,.45);background:var(--bg-3)}
+.avatar{
+  width:56px;height:56px;border-radius:50%;
+  display:grid;place-items:center;font-weight:900;font-size:20px;color:#0d0d11;
+  background:linear-gradient(135deg,#ff2d55,#ffb020);flex-shrink:0;
+}
+.avatar.b{background:linear-gradient(135deg,#00e5a0,#4aa8ff)}
+.avatar.c{background:linear-gradient(135deg,#ffb020,#ff6b3d)}
+.avatar.d{background:linear-gradient(135deg,#a86bff,#ff4aa8)}
+.author-card h3{font-size:15px;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-card h3 .role{font-size:11px;font-weight:600;color:var(--accent-2);
+  border:1px solid rgba(0,229,160,.3);padding:1px 7px;border-radius:999px}
+.author-card p{font-size:13px;color:var(--txt-2);margin-top:6px}
+.a-stats{display:flex;gap:14px;font-size:11.5px;color:#84849a;margin-top:9px;flex-wrap:wrap}
+.a-stats b{color:var(--txt)}
+.author-link{
+  margin-top:10px;font-size:12px;color:var(--accent);font-weight:600;
+  display:inline-flex;align-items:center;gap:4px;
+}
+.author-link:hover{text-decoration:underline}
+
+/* ---------- 评论区 双列短评 + 评分摘要 ---------- */
+.rating-summary{
+  display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;
+  background:linear-gradient(120deg,var(--bg-3),var(--bg-2));
+  border:1px solid var(--line);border-radius:16px;padding:24px 28px;margin-bottom:24px;
+}
+.rating-big{text-align:center}
+.rating-big b{font-size:44px;font-weight:900;line-height:1;color:var(--accent-3)}
+.rating-big span{display:block;font-size:12px;color:var(--txt-2);margin-top:4px}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:56px 1fr 34px;gap:10px;align-items:center;font-size:12px;color:var(--txt-2)}
+.bar i{display:block;height:6px;border-radius:4px;background:var(--bg);overflow:hidden}
+.bar i em{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--accent),var(--accent-3))}
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comment-card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:13px;padding:17px 19px;
+}
+.cc-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.cc-av{
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  font-size:12px;font-weight:800;color:#0d0d11;flex-shrink:0;
+}
+.cc-head b{font-size:13px}
+.cc-head time{font-size:11px;color:#72728a;margin-left:auto}
+.comment-card p{font-size:13.5px;color:#c2c2d0;line-height:1.68}
+.cc-foot{display:flex;gap:14px;font-size:11.5px;color:#72728a;margin-top:10px}
+.cc-foot button:hover{color:var(--accent)}
+
+/* ---------- 企业动态 timeline ---------- */
+.news-timeline{display:grid;gap:2px}
+.news-row{
+  display:grid;grid-template-columns:110px minmax(0,1fr);
+  gap:20px;padding:18px 0;border-bottom:1px dashed var(--line);
+}
+.news-row:last-child{border-bottom:none}
+.news-date{font-size:12.5px;font-weight:700;color:var(--accent-2);letter-spacing:.03em}
+.news-row h3{font-size:15px;font-weight:700}
+.news-row p{font-size:13px;color:var(--txt-2);margin-top:4px}
+
+/* ---------- 合作墙 ---------- */
+.partner-wall{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:14px;
+}
+.partner{
+  border:1px solid var(--line);border-radius:12px;background:var(--bg-2);
+  padding:20px 14px;text-align:center;font-size:13.5px;font-weight:700;
+  color:var(--txt-2);transition:.2s;
+}
+.partner:hover{color:var(--txt);border-color:rgba(255,176,32,.5);background:var(--bg-3)}
+.partner small{display:block;font-size:11px;font-weight:400;color:#6d6d80;margin-top:3px}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:10px}
+.faq-list details{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:12px;
+  padding:15px 18px;transition:.2s;
+}
+.faq-list details[open]{border-color:rgba(255,45,85,.45)}
+.faq-list summary{
+  cursor:pointer;font-size:14.5px;font-weight:700;list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";color:var(--accent);font-size:19px;font-weight:400;line-height:1}
+.faq-list details[open] summary::after{content:"–"}
+.faq-list details p{font-size:13.5px;color:var(--txt-2);margin-top:10px;line-height:1.75}
+
+/* ---------- 投稿 CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,rgba(255,45,85,.16),rgba(0,229,160,.08));
+  border:1px solid rgba(255,45,85,.3);border-radius:18px;
+  padding:36px;display:flex;align-items:center;justify-content:space-between;
+  gap:26px;flex-wrap:wrap;
+}
+.cta-band h2{font-size:clamp(20px,2.8vw,27px);font-weight:900}
+.cta-band p{font-size:13.5px;color:var(--txt-2);margin-top:6px;max-width:520px}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#09090c;border-top:1px solid var(--line);padding:52px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(2,1fr);gap:34px}
+.foot-grid h4{font-size:13px;font-weight:800;margin-bottom:14px;color:var(--txt)}
+.foot-grid li{font-size:13px;color:var(--txt-2);padding:4px 0}
+.foot-grid li a:hover{color:var(--accent)}
+.foot-brand p{font-size:13px;color:var(--txt-2);margin-top:12px;max-width:340px}
+.foot-bottom{
+  border-top:1px solid var(--line);margin-top:34px;padding-top:20px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:#6d6d80;
+}
+
+/* ---------- 浮层 / Toast / 弹窗 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:#f2f2f5;color:#0d0d11;font-size:13.5px;font-weight:600;
+  padding:11px 20px;border-radius:10px;opacity:0;pointer-events:none;
+  transition:.28s;z-index:200;box-shadow:0 14px 40px -12px rgba(0,0,0,.8);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(5,5,8,.78);backdrop-filter:blur(5px);
+  display:none;place-items:center;z-index:180;padding:22px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:18px;
+  max-width:460px;width:100%;padding:28px;position:relative;
+}
+.modal h3{font-size:19px;font-weight:800;margin-bottom:10px}
+.modal p{font-size:13.5px;color:var(--txt-2);margin-bottom:16px}
+.modal label{display:block;font-size:12.5px;color:var(--txt-2);margin:12px 0 6px}
+.modal input,.modal textarea{
+  width:100%;background:var(--bg-3);border:1px solid var(--line);
+  border-radius:9px;padding:10px 12px;color:var(--txt);font-size:13.5px;
+  outline:none;font-family:inherit;resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--accent)}
+.modal-close{
+  position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:8px;
+  display:grid;place-items:center;border:1px solid var(--line);color:var(--txt-2);
+}
+.modal-close:hover{color:var(--accent);border-color:var(--accent)}
+.modal-actions{display:flex;gap:10px;margin-top:20px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.share-row button{
+  flex:1;min-width:88px;border:1px solid var(--line);border-radius:10px;
+  padding:11px 8px;font-size:13px;font-weight:600;background:var(--bg-3);
+}
+.share-row button:hover{border-color:var(--accent);color:var(--accent)}
+
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:12px;
+  background:var(--accent);color:#fff;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  box-shadow:0 12px 30px -12px rgba(255,45,85,.9);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top svg{width:17px;height:17px;fill:#fff}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:900px){
+  .intro-panel,.focus-grid,.author-grid,.comment-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .analysis{padding:26px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .rating-summary{grid-template-columns:1fr;gap:16px}
+  .news-row{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:600px){
+  .section{padding:44px 0}
+  .hero{padding:48px 0 40px}
+  .hero-stats{grid-template-columns:1fr}
+  .split-figs{grid-template-columns:1fr}
+  .vitem{grid-template-columns:44px minmax(0,1fr);row-gap:8px}
+  .v-actions{grid-column:1/-1;justify-content:flex-end}
+  .cta-band{padding:24px}
+  .foot-grid{grid-template-columns:1fr}
+  .author-card{grid-template-columns:1fr}
+  .avatar{width:48px;height:48px;font-size:17px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice-bar" role="region" aria-label="站内公告">
+    <span class="nb-tag">官方发布</span>
+    <div class="notice-track">
+      <span>「城市夜行」纪录短片 4K 高清修复版已上线</span>
+      <span>12 月创作者扶持计划报名开启，共 60 个名额</span>
+      <span>「幕后之眼」专题更新第 6 集：一把灯光下的戏</span>
+      <span>新版播放器支持 0.5 倍速与 24 帧逐帧截图</span>
+      <span>「城市夜行」纪录短片 4K 高清修复版已上线</span>
+      <span>12 月创作者扶持计划报名开启，共 60 个名额</span>
+      <span>「幕后之眼」专题更新第 6 集：一把灯光下的戏</span>
+      <span>新版播放器支持 0.5 倍速与 24 帧逐帧截图</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap hd-inner">
+      <a class="brand" href="#top" aria-label="电影天堂官网首页">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#fff"/></svg>
+        </span>
+        <span class="brand-name">电影天堂<small>DIANYING TIANTANG</small></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#focus">焦点</a>
+        <a href="#analysis">深度解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="hd-tools">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 015.9 13.4l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1110 2zm0 2a6 6 0 100 12 6 6 0 000-12z"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索片名 / 创作者 / 专题" aria-label="搜索片名、创作者或专题">
+        </form>
+        <button class="btn btn-primary btn-sm" data-open="upload">投稿入口</button>
+        <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <nav aria-label="移动端导航">
+        <a href="#focus">焦点推荐</a>
+        <a href="#analysis">关键词深度解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <button class="btn btn-primary" style="width:100%" data-open="upload">投稿入口</button>
+    </div>
+  </header>
+  <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+</div>
+
+<main id="top">
+
+  <!-- ========== HERO：品牌首屏 ========== -->
+  <section class="hero">
+    <div class="wrap">
+      <div style="text-align:center">
+        <span class="hero-eyebrow">官方网站 · 品牌直达</span>
+      </div>
+      <h1>电影天堂 <em>全线观看免费电影</em> 的原创影视品牌平台</h1>
+      <p class="hero-sub">
+        作为深耕影视内容生态的企业级视频品牌，电影天堂以原创、正版、高清为核心标准，
+        为创作者与观众搭建值得信赖的内容社区。
+      </p>
+
+      <div class="hero-visual">
+        <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 525'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23181b2e'/%3E%3Cstop offset='1' stop-color='%23402a3d'/%3E%3C/linearGradient%3E%3ClinearGradient id='beam' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23ff2d55' stop-opacity='.0'/%3E%3Cstop offset='.5' stop-color='%23ffb020' stop-opacity='.8'/%3E%3Cstop offset='1' stop-color='%23ff2d55' stop-opacity='.1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='525' fill='url(%23sky)'/%3E%3Ccircle cx='905' cy='130' r='86' fill='%23ffb020' opacity='.22'/%3E%3Ccircle cx='905' cy='130' r='46' fill='%23ffd36b' opacity='.5'/%3E%3Cpath d='M0 420 L180 300 L330 372 L470 250 L640 350 L800 232 L980 330 L1200 250 L1200 525 L0 525 Z' fill='%23101826' opacity='.9'/%3E%3Cpath d='M0 470 L210 380 L400 430 L600 340 L820 420 L1040 350 L1200 400 L1200 525 L0 525 Z' fill='%230a0c14'/%3E%3Crect x='0' y='0' width='1200' height='525' fill='url(%23beam)' opacity='.25'/%3E%3Cg stroke='%23ff2d55' stroke-width='2' opacity='.55'%3E%3Cpath d='M120 90 h200'/%3E%3Cpath d='M120 90 v40'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.16'%3E%3Crect x='260' y='430' width='46' height='95' rx='4'/%3E%3Crect x='316' y='452' width='34' height='73' rx='4'/%3E%3Crect x='360' y='418' width='52' height='107' rx='4'/%3E%3C/g%3E%3Cg fill='%2300e5a0' opacity='.5'%3E%3Crect x='1000' y='462' width='26' height='63' rx='3'/%3E%3Crect x='1034' y='440' width='20' height='85' rx='3'/%3E%3C/g%3E%3C/svg%3E"
+             alt="电影天堂品牌主视觉：夜色山谷中的光影之城与宽幅天幕">
+        <div class="hv-overlay">
+          <span class="hv-badge">★ 年度主推</span>
+          <strong>「城市夜行」系列：一部关于光影与人的纪录长片</strong>
+          <p>六座城市、四十个夜晚、两百小时素材，电影天堂原创团队用高清镜头记录城市在深夜里的呼吸。</p>
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#focus" class="btn btn-primary">立即观看精品内容</a>
+        <a href="#authors" class="btn btn-ghost">认识创作者</a>
+        <button class="btn btn-ghost" data-open="upload">上传我的作品</button>
+      </div>
+
+      <div class="hero-stats">
+        <div><b>12,800+</b><span>原创高清影视作品</span></div>
+        <div><b>3,200 万</b><span>社区注册用户</span></div>
+        <div><b>98.6%</b><span>用户口碑好评率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 企业简介 ========== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="intro-panel">
+        <div>
+          <span class="sec-kicker">品牌简介</span>
+          <h3>一家把「看好电影」当作长期事业的公司</h3>
+          <p>
+            电影天堂官方网站由星幕文化传媒有限公司持续运营，是面向大众用户的原创影视视频平台。
+            我们围绕全线观看免费电影这一核心体验，建立了从内容策划、原创拍摄、正版授权到高清转码的完整内容生产线。
+            平台以企业级标准运营，深耕影视垂直领域，为创作者提供稳定的发布与分成机制，
+            为观众提供可检索、可收藏、可讨论的内容社区。我们相信，一个值得信赖的视频品牌，
+            既需要行业领先的技术底座，也需要真实温暖的社区氛围。用户至上不是口号，
+            而是我们每一次播放器迭代与内容审核的真实出发点。
+          </p>
+        </div>
+        <ul class="intro-list">
+          <li><span class="dot"></span><span><b>原创优先：</b>每年投入超 300 部自制短片与纪录内容，正版授权库持续扩容。</span></li>
+          <li><span class="dot g"></span><span><b>高清标准：</b>全站支持 4K 与 HDR 转码，专业字幕与多音轨配置。</span></li>
+          <li><span class="dot o"></span><span><b>社区共创：</b>投票、报名、挑战赛与创作激励并行，让影响力回到创作者手中。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 焦点 + 热门视频流 ========== -->
+  <section class="section" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">今日焦点</span>
+          <h2>电影天堂焦点推荐：<span>全线观看免费电影</span>的第一站</h2>
+          <p>编辑部每日筛选 2 至 4 部重点作品进行首页推荐，兼顾口碑、创新与社区热度。</p>
+        </div>
+        <a href="#topics" class="btn btn-ghost btn-sm">查看全部专题</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322294a'/%3E%3Cstop offset='1' stop-color='%23141224'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23a)'/%3E%3Cg stroke='%23ffb020' stroke-width='1.5' opacity='.35'%3E%3Cpath d='M0 380 H800'/%3E%3Cpath d='M0 300 H800'/%3E%3Cpath d='M120 500 V180'/%3E%3Cpath d='M300 500 V120'/%3E%3Cpath d='M500 500 V220'/%3E%3Cpath d='M680 500 V150'/%3E%3C/g%3E%3Crect x='250' y='160' width='300' height='190' rx='10' fill='%23090b14' stroke='%23ff2d55' stroke-width='2'/%3E%3Ccircle cx='400' cy='255' r='44' fill='none' stroke='%23ff2d55' stroke-width='3'/%3E%3Cpath d='M386 233 L424 255 L386 277 Z' fill='%23ff2d55'/%3E%3Ccircle cx='150' cy='110' r='52' fill='%2300e5a0' opacity='.16'/%3E%3Ccircle cx='660' cy='420' r='70' fill='%23ff2d55' opacity='.14'/%3E%3C/svg%3E"
+               alt="焦点作品《夜色放映厅》海报：暗色影院放映厅与红色播放标识">
+          <div class="fc-body">
+            <div class="fc-tags">
+              <span class="tag">编辑精选</span><span class="tag g">纪录长片</span><span class="tag o">4K 高清</span>
+            </div>
+            <h3>《夜色放映厅》第 3 季：一间老电影院与它的三十位常客</h3>
+            <p>导演组用一年时间驻守城南最后一家胶片影院，把常客们的故事一帧帧留在电影天堂的高清档案里。</p>
+            <div class="meta-row">
+              <span>创作者 <b>纪野</b></span>
+              <span>播放 <b>126.8 万</b></span>
+              <span>收藏 <b>3.2 万</b></span>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <div class="vnum">01</div>
+            <div>
+              <h3>《二十四帧》剪辑课：把一场雨拆成五个情绪层次</h3>
+              <p>从素材筛选到节奏对齐，逐帧讲解情绪递进的剪辑逻辑，适合进阶创作者。</p>
+              <div class="vm"><span>作者：白露</span><span>播放 48.6 万</span><span>点赞 2.1 万</span><span class="tag g" style="padding:0 7px">教程干货</span></div>
+            </div>
+            <div class="v-actions">
+              <button class="icon-btn js-like" aria-label="点赞《二十四帧》剪辑课">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.2-8.6C1.2 9.4 2.7 6 6 6c2 0 3.2 1.2 4 2.3C10.8 7.2 12 6 14 6c3.3 0 4.8 3.4 3.2 6.4C19 16.4 12 21 12 21z"/></svg>
+              </button>
+              <button class="icon-btn js-save" aria-label="收藏《二十四帧》剪辑课">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="vitem">
+            <div class="vnum">02</div>
+            <div>
+              <h3>《夜班公交》第二集：末班车上的六种人生</h3>
+              <p>跟随 22 路末班车走完一圈，把镜头交给乘客，让城市在凌晨一点说话。</p>
+              <div class="vm"><span>作者：沈舟</span><span>播放 83.4 万</span><span>点赞 4.6 万</span><span class="tag" style="padding:0 7px">城市探索</span></div>
+            </div>
+            <div class="v-actions">
+              <button class="icon-btn js-like" aria-label="点赞《夜班公交》第二集">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.2-8.6C1.2 9.4 2.7 6 6 6c2 0 3.2 1.2 4 2.3C10.8 7.2 12 6 14 6c3.3 0 4.8 3.4 3.2 6.4C19 16.4 12 21 12 21z"/></svg>
+              </button>
+              <button class="icon-btn js-save" aria-label="收藏《夜班公交》第二集">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="vitem">
+            <div class="vnum">03</div>
+            <div>
+              <h3>《一勺一味》冬至篇：南方汤圆与北方饺子的对谈</h3>
+              <p>两位厨龄三十年的长辈同框，把家常做法拍成了有温度的美食纪录。</p>
+              <div class="vm"><span>作者：陈晚</span><span>播放 61.2 万</span><span>点赞 3.4 万</span><span class="tag o" style="padding:0 7px">美食烹饪</span></div>
+            </div>
+            <div class="v-actions">
+              <button class="icon-btn js-like" aria-label="点赞《一勺一味》冬至篇">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.2-8.6C1.2 9.4 2.7 6 6 6c2 0 3.2 1.2 4 2.3C10.8 7.2 12 6 14 6c3.3 0 4.8 3.4 3.2 6.4C19 16.4 12 21 12 21z"/></svg>
+              </button>
+              <button class="icon-btn js-save" aria-label="收藏《一勺一味》冬至篇">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="vitem">
+            <div class="vnum">04</div>
+            <div>
+              <h3>《镜后》创作者访谈：我们为什么坚持拍家乡</h3>
+              <p>对话三位县域影像创作者，聊设备、预算、拍摄许可，也聊留下来这件事。</p>
+              <div class="vm"><span>作者：电影天堂编辑部</span><span>播放 35.7 万</span><span>点赞 1.8 万</span><span class="tag g" style="padding:0 7px">人物访谈</span></div>
+            </div>
+            <div class="v-actions">
+              <button class="icon-btn js-like" aria-label="点赞《镜后》创作者访谈">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.2-8.6C1.2 9.4 2.7 6 6 6c2 0 3.2 1.2 4 2.3C10.8 7.2 12 6 14 6c3.3 0 4.8 3.4 3.2 6.4C19 16.4 12 21 12 21z"/></svg>
+              </button>
+              <button class="icon-btn js-save" aria-label="收藏《镜后》创作者访谈">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="vitem">
+            <div class="vnum">05</div>
+            <div>
+              <h3>《胶片余温》第十集：被重新冲洗的童年底片</h3>
+              <p>一次偶然的底片整理，引出一段关于家庭录像带与旧时光的治愈影像。</p>
+              <div class="vm"><span>作者：林间</span><span>播放 29.9 万</span><span>点赞 1.5 万</span><span class="tag" style="padding:0 7px">治愈影像</span></div>
+            </div>
+            <div class="v-actions">
+              <button class="icon-btn js-like" aria-label="点赞《胶片余温》第十集">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.2-8.6C1.2 9.4 2.7 6 6 6c2 0 3.2 1.2 4 2.3C10.8 7.2 12 6 14 6c3.3 0 4.8 3.4 3.2 6.4C19 16.4 12 21 12 21z"/></svg>
+              </button>
+              <button class="icon-btn js-save" aria-label="收藏《胶片余温》第十集">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 011 1v17l-7-4-7 4V4a1 1 0 011-1z"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 关键词深度解析 ========== -->
+  <section class="section" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">行业观察 · 深度解析</span>
+          <h2>读懂「全线观看免费电影」：<span>电影天堂</span>的内容方法论</h2>
+          <p>一个视频品牌如何把免费观看做得专业、持久、值得信赖，这是本篇深度解析要回答的问题。</p>
+        </div>
+      </div>
+
+      <div class="analysis">
+        <h3>一、为什么「全线观看」是内容平台的基本功</h3>
+        <p>
+          很多观众第一次听到<strong>全线观看免费电影</strong>，脑海里浮现的是海量片单与点击即播。
+          但在电影天堂官网的运营视角里，这六个字真正的难点不在「多」，而在「全」与「稳」。
+          所谓全线，指的是从院线佳作、独立纪录、教学短片到社区投稿，所有内容都能在同一条内容链路上被找到、
+          被播放、被讨论。我们为此建立了统一的元数据规范：每一条上架内容都必须完成片名、年份、
+          导演、时长、画质档位、字幕语言与内容标签的多维标注。正是这些看不见的字段，
+          让用户能在三秒内从十二万条内容里找到想看的那一部，也让企业的内容生态具备了可检索、可复用的价值。
+        </p>
+        <p>
+          另一层难度在播放端。全线观看意味着用户可能在千元机、旗舰平板、老款笔记本甚至客厅电视上打开同一部影片。
+          电影天堂的转码管线会为每条内容生成多档清晰度，并针对弱网环境做自适应降级，
+          保证画面在高清与流畅之间平滑过渡。这不是炫技，而是对「用户至上」四个字最朴素的回应。
+        </p>
+
+        <div class="pull">
+          「免费」不是廉价，而是把门槛交给我们，把选择交给观众。品质与口碑，正是在一次次稳定播放里积累出来的。
+        </div>
+
+        <h3>二、免费模式背后，一个视频品牌如何持续运营</h3>
+        <p>
+          围绕<strong>全线观看免费电影</strong>，行业里最常见的质疑是：既然免费，钱从哪来？电影天堂的答案是三条腿走路。
+          第一条是正版授权与联合出品，平台与多家影视制作机构建立长期合作，以内容置换和联合发行降低成本；
+          第二条是创作者生态分成，优质原创作者可以通过播放量、收藏量与专题入选获得稳定激励，让内容供给形成正向循环；
+          第三条是品牌合作与技术服务，为合作方提供定制短片、宣发支持与技术转码能力。
+          三条腿彼此支撑，使平台在持续运营中保持内容品质，而不是靠流量投机。
+        </p>
+        <div class="split-figs">
+          <figure>
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%231a1f30'/%3E%3Cg fill='%23ff2d55' opacity='.85'%3E%3Crect x='70' y='250' width='44' height='70' rx='4'/%3E%3Crect x='132' y='200' width='44' height='120' rx='4'/%3E%3Crect x='194' y='150' width='44' height='170' rx='4'/%3E%3C/g%3E%3Cg fill='%2300e5a0' opacity='.8'%3E%3Crect x='286' y='220' width='44' height='100' rx='4'/%3E%3Crect x='348' y='120' width='44' height='200' rx='4'/%3E%3Crect x='410' y='70' width='44' height='250' rx='4'/%3E%3C/g%3E%3Cg stroke='%23ffb020' stroke-width='2' fill='none' opacity='.7'%3E%3Cpath d='M90 250 L154 200 L216 150 L308 220 L370 120 L432 70'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.14'%3E%3Crect x='500' y='60' width='90' height='230' rx='10'/%3E%3C/g%3E%3C/svg%3E"
+                 alt="电影天堂内容生态数据柱状图：原创供给与观看量逐年上升">
+            <figcaption>近三年原创供给与观看量变化趋势示意</figcaption>
+          </figure>
+          <figure>
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23141722'/%3E%3Ccircle cx='320' cy='180' r='118' fill='none' stroke='%232a2f45' stroke-width='26'/%3E%3Ccircle cx='320' cy='180' r='118' fill='none' stroke='%23ff2d55' stroke-width='26' stroke-dasharray='420 742' transform='rotate(-90 320 180)'/%3E%3Ccircle cx='320' cy='180' r='118' fill='none' stroke='%2300e5a0' stroke-width='26' stroke-dasharray='180 742' stroke-dashoffset='-430' transform='rotate(-90 320 180)'/%3E%3Ctext x='320' y='176' text-anchor='middle' fill='%23f2f2f5' font-size='34' font-family='sans-serif' font-weight='bold'%3E72%25%3C/text%3E%3Ctext x='320' y='204' text-anchor='middle' fill='%23a9a9b6' font-size='15' font-family='sans-serif'%3E原创内容占比%3C/text%3E%3C/svg%3E"
+                 alt="电影天堂原创内容占比环形图：原创内容占比达百分之七十二">
+            <figcaption>平台原创内容占比与外部授权结构</figcaption>
+          </figure>
+        </div>
+
+        <h3>三、从「看见」到「参与」：社区是免费的另一种价值</h3>
+        <p>
+          <strong>全线观看免费电影</strong>如果只停留在播放，它就只是一次性消费。电影天堂希望内容能带来停留、
+          讨论与二次创作。因此我们把投票、报名、挑战与投稿放进了产品骨架：每季「城市影像挑战」开放报名后，
+          创作者提交三分钟以内的短片，社区用户参与投票，入选作品获得首页推荐与制作支持。
+          去年第四季度，共有 1,140 位创作者报名，产生 372 部合格投稿，其中 26 部进入了平台的精品内容序列。
+          这些数字背后是社区活力的真实体现，也是我们区别于单纯影视站点的关键。
+        </p>
+        <p>
+          与此同时，评论区的设计也刻意保留了「长评」空间。用户可以在影片页写下三百字以上的观后感，
+          优秀长评会被编辑收录进专题。我们观察到一个有趣的现象：纪录片的评论区往往比剧情片更活跃，
+          观众会在那里交换拍摄地信息、联系方式，甚至线下约看。这种真实、温暖的连接，
+          正是内容生态最难得的副产品。
+        </p>
+
+        <h3>四、企业与创作者一起成长，才是长期主义</h3>
+        <p>
+          作为一家持续运营的影视品牌，电影天堂把「陪伴成长」写进了创作扶持机制。
+          新人上传作品后，系统会自动生成一份剪辑节奏与音量均衡的建议报告；
+          通过初审后，创作者可以申请一对一辅导，由平台签约导演与剪辑师提供反馈。
+          我们并不承诺每个人都会成为行业领先的名字，但我们承诺每一次认真投稿都会被看见。
+          这也是我们理解的匠心：不追求短期爆款，而是一步步把内容底座做厚，
+          让全线观看免费电影的体验在下一轮技术变化中依然成立。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 专题企划 ========== -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">专题企划</span>
+          <h2>正在进行的<span>电影天堂</span>企划：品牌故事与原创内容并行</h2>
+          <p>专题是平台组织内容的方式，也是创作者展示影响力的舞台，每组专题均含三条以上内容条目。</p>
+        </div>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="tc-top">
+            <span class="tag">品牌故事</span>
+            <span class="status">更新中 · 第 6 集</span>
+          </div>
+          <h3>幕后之眼：一部短片的诞生全过程</h3>
+          <p>从分镜会到杀青宴，完整记录电影天堂自制短片《长夜将明》的四十天制作周期。</p>
+          <ul class="tc-list">
+            <li>第 4 集：美术组如何在 12 平米里造出一间 90 年代卧室</li>
+            <li>第 5 集：一场雨戏的三套方案与最终选择</li>
+            <li>第 6 集：一把灯光下的戏，摄影指导现场复盘</li>
+          </ul>
+        </article>
+
+        <article class="topic-card">
+          <div class="tc-top">
+            <span class="tag g">社区共创</span>
+            <span class="status warm">报名进行中</span>
+          </div>
+          <h3>城市影像挑战赛：用三分钟讲一座城</h3>
+          <p>面向全站创作者开放报名，提交三分钟以内的城市短片，参与社区投票与专业评审。</p>
+          <ul class="tc-list">
+            <li>投稿通道开放至 12 月 28 日，支持手机与相机拍摄</li>
+            <li>入围作品将获得首页推荐与高清转码支持</li>
+            <li>终评由五位导演与三位平台编辑共同完成</li>
+          </ul>
+        </article>
+
+        <article class="topic-card">
+          <div class="tc-top">
+            <span class="tag o">精品内容</span>
+            <span class="status">已完结 · 全 10 集</span>
+          </div>
+          <h3>胶片余温：旧影像修复计划</h3>
+          <p>电影天堂联合地方影像馆，修复并数字化上世纪八十年代至今的家庭影像与地方记录。</p>
+          <ul class="tc-list">
+            <li>已完成 86 卷胶片的高清扫描与色彩校正</li>
+            <li>第十集聚焦被重新冲洗的童年底片</li>
+            <li>修复成果将长期留存在平台公共档案库</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 创作者矩阵 ========== -->
+  <section class="section" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">创作者矩阵</span>
+          <h2>是谁在为<span>全线观看免费电影</span>持续供给优质内容</h2>
+          <p>平台签约与社区活跃创作者共同组成内容生态，以下为近期表现突出的六位。</p>
+        </div>
+      </div>
+
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar">纪</div>
+          <div>
+            <h3>纪野 <span class="role">签约导演</span></h3>
+            <p>擅长纪录长片与城市题材，习惯用固定机位等待真实发生。代表作《夜色放映厅》系列，拍摄周期长达一年，坚持同期声与自然光，作品在平台累计播放超过四百万次，被多家媒体转载报道。</p>
+            <div class="a-stats"><span>作品 <b>42</b></span><span>粉丝 <b>68.4 万</b></span><span>领域 <b>城市纪录</b></span></div>
+            <button class="author-link" data-open="author" data-name="纪野">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar b">白</div>
+          <div>
+            <h3>白露 <span class="role">剪辑讲师</span></h3>
+            <p>前广告公司剪辑师，转做影视教学。她的《二十四帧》系列把复杂剪辑理论拆成可执行步骤，强调「先想清楚情绪，再动时间线」。课程配套工程文件全部免费下载，是平台教程区收藏量最高的作者之一。</p>
+            <div class="a-stats"><span>作品 <b>96</b></span><span>粉丝 <b>51.2 万</b></span><span>领域 <b>教程干货</b></span></div>
+            <button class="author-link" data-open="author" data-name="白露">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar c">沈</div>
+          <div>
+            <h3>沈舟 <span class="role">社区创作者</span></h3>
+            <p>白天是地铁检修员，夜里带着相机拍末班车。他的《夜班公交》系列完全用手机完成，靠稳定器与自然光拍出了电影感。沈舟说，最想记录的是那些在车上睡着的人，因为他们看起来最不设防。</p>
+            <div class="a-stats"><span>作品 <b>28</b></span><span>粉丝 <b>33.7 万</b></span><span>领域 <b>城市探索</b></span></div>
+            <button class="author-link" data-open="author" data-name="沈舟">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar d">陈</div>
+          <div>
+            <h3>陈晚 <span class="role">美食纪录</span></h3>
+            <p>做过八年厨房，后来拿起摄影机拍灶台。她坚持每道菜都从食材源头拍起，不摆盘、不美化，只保留火候与蒸汽的声音。《一勺一味》系列已更新三季，成为平台节气内容的重要部分。</p>
+            <div class="a-stats"><span>作品 <b>64</b></span><span>粉丝 <b>44.9 万</b></span><span>领域 <b>美食烹饪</b></span></div>
+            <button class="author-link" data-open="author" data-name="陈晚">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar b">林</div>
+          <div>
+            <h3>林间 <span class="role">影像修复</span></h3>
+            <p>影像修复师，专注家庭录像带与老胶片的数字化。他相信旧影像的价值不在清晰度，而在其中的人。林间的工作台常年堆着不同年代的胶片盒，他的视频几乎没有配乐，只有胶片转动的机械声。</p>
+            <div class="a-stats"><span>作品 <b>37</b></span><span>粉丝 <b>26.5 万</b></span><span>领域 <b>治愈影像</b></span></div>
+            <button class="author-link" data-open="author" data-name="林间">查看作者档案 →</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar c">周</div>
+          <div>
+            <h3>周叙 <span class="role">深度访谈</span></h3>
+            <p>前纸媒记者，现专注视频访谈。她的提问方式以耐心著称，常常一个问题等对方想上十几秒。周叙主持的《镜后》系列已访谈四十六位影像工作者，被观众称为「最不着急的创作者对话」。</p>
+            <div class="a-stats"><span>作品 <b>53</b></span><span>粉丝 <b>39.1 万</b></span><span>领域 <b>人物访谈</b></span></div>
+            <button class="author-link" data-open="author" data-name="周叙">查看作者档案 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 用户口碑 ========== -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">用户口碑</span>
+          <h2>真实评价，是<span>电影天堂</span>最在意的口碑资产</h2>
+          <p>以下评价来自站内长评区与线下观影活动回访，未经删改。</p>
+        </div>
+      </div>
+
+      <div class="rating-summary">
+        <div class="rating-big">
+          <b>4.8</b>
+          <span>综合评分 / 5.0</span>
+        </div>
+        <div class="bars">
+          <div class="bar"><span>画质</span><i><em style="width:96%"></em></i><span>4.8</span></div>
+          <div class="bar"><span>片库</span><i><em style="width:92%"></em></i><span>4.6</span></div>
+          <div class="bar"><span>播放</span><i><em style="width:98%"></em></i><span>4.9</span></div>
+          <div class="bar"><span>社区</span><i><em style="width:90%"></em></i><span>4.5</span></div>
+        </div>
+      </div>
+
+      <div class="comment-grid">
+        <article class="comment-card">
+          <div class="cc-head">
+            <span class="cc-av" style="background:#ff2d55">阿</span>
+            <b>阿岚</b><time>12 月 1 日</time>
+          </div>
+          <p>追《夜色放映厅》追到第三季，最打动我的是导演没有给常客们加任何滤镜。老电影院拆掉那天，镜头就静静地停在空座位上，什么都没说，但我哭了好久。</p>
+          <div class="cc-foot"><button class="js-like-text">有用 128</button><span>回应 21</span></div>
+        </article>
+
+        <article class="comment-card">
+          <div class="cc-head">
+            <span class="cc-av" style="background:#00e5a0">青</span>
+            <b>青石巷</b><time>11 月 28 日</time>
+          </div>
+          <p>作为影视专业学生，白露的剪辑课基本是我的第二课堂。她把「为什么这里要切」讲得特别清楚，而不是只告诉你「这里要切」。工程文件能下载这点太良心了。</p>
+          <div class="cc-foot"><button class="js-like-text">有用 96</button><span>回应 14</span></div>
+        </article>
+
+        <article class="comment-card">
+          <div class="cc-head">
+            <span class="cc-av" style="background:#ffb020">老</span>
+            <b>老周不熬夜</b><time>11 月 24 日</time>
+          </div>
+          <p>说点不一样的。前两天家里网络很差，我以为要卡成幻灯片，结果自动降了清晰度还是一次没断。这种细节可能没人夸，但对我这种通勤路上看片的人真的重要。</p>
+          <div class="cc-foot"><button class="js-like-text">有用 73</button><span>回应 9</span></div>
+        </article>
+
+        <article class="comment-card">
+          <div class="cc-head">
+            <span class="cc-av" style="background:#a86bff">南</span>
+            <b>南瓜粥</b><time>11 月 20 日</time>
+          </div>
+          <p>参加了城市影像挑战赛，第一次投稿特别紧张。没想到收到了系统给的剪辑建议报告，还标注了音量波动的位置。虽然没入围，但那种被认真对待的感觉很珍贵。</p>
+          <div class="cc-foot"><button class="js-like-text">有用 211</button><span>回应 35</span></div>
+        </article>
+
+        <article class="comment-card">
+          <div class="cc-head">
+            <span class="cc-av" style="background:#4aa8ff">K</span>
+            <b>K 先生的硬盘</b><time>11 月 18 日</time>
+          </div>
+          <p>片库确实够全，尤其纪录片这块比很多平台认真。建议一个：希望分类里能按拍摄地筛，我想集中看西南地区的片子，现在只能一条条翻。</p>
+          <div class="cc-foot"><button class="js-like-text">有用 64</button><span>回应 12</span></div>
+        </article>
+
+        <article class="comment-card">
+          <div class="cc-head">
+            <span class="cc-av" style="background:#ff6b3d">月</span>
+            <b>月光修理铺</b><time>11 月 15 日</time>
+          </div>
+          <p>林间的修复视频我一集不落。他修的那卷 1987 年的胶片里，出现了我小时候住的那条街。那一刻我觉得所谓全线观看免费电影，其实也是在帮普通人保存记忆。</p>
+          <div class="cc-foot"><button class="js-like-text">有用 302</button><span>回应 47</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 企业动态 ========== -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">企业动态 · 官方发布</span>
+          <h2><span>电影天堂</span>近期动态与内容更新日志</h2>
+          <p>品牌资讯与产品更新同步发布，确保用户与创作者第一时间获知。</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" data-open="share">分享本页</button>
+      </div>
+
+      <div class="news-timeline">
+        <div class="news-row">
+          <div class="news-date">2026.12.01</div>
+          <div>
+            <h3>「幕后之眼」专题第 6 集上线，摄影指导现场复盘雨戏布光</h3>
+            <p>本期首次公开《长夜将明》的灯光示意图与色温参数，供创作者参考学习。</p>
+          </div>
+        </div>
+        <div class="news-row">
+          <div class="news-date">2026.11.26</div>
+          <div>
+            <h3>12 月创作者扶持计划开放报名，共 60 个名额</h3>
+            <p>入选者将获得制作补贴、一对一辅导与首页推荐位，报名截止 12 月 20 日。</p>
+          </div>
+        </div>
+        <div class="news-row">
+          <div class="news-date">2026.11.19</div>
+          <div>
+            <h3>播放器 4.2 版本发布：支持 0.5 倍速与逐帧截图</h3>
+            <p>新增多音轨切换与字幕字号自定义，移动端同步更新，修复部分机型画面抖动问题。</p>
+          </div>
+        </div>
+        <div class="news-row">
+          <div class="news-date">2026.11.08</div>
+          <div>
+            <h3>电影天堂与三家地方影像馆达成内容合作</h3>
+            <p>共同推进老旧胶片的数字化修复，首批 120 卷素材已进入扫描流程。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 合作品牌 ========== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">合作伙伴</span>
+          <h2>与<span>电影天堂</span>一起建设内容生态的伙伴</h2>
+          <p>覆盖影视制作、影像技术与地方文化机构，合作稳定且持续扩大。</p>
+        </div>
+      </div>
+      <div class="partner-wall">
+        <div class="partner">星幕文化<small>联合出品</small></div>
+        <div class="partner">长夜制片<small>内容制作</small></div>
+        <div class="partner">快帧科技<small>转码技术</small></div>
+        <div class="partner">城南影像馆<small>档案修复</small></div>
+        <div class="partner">山野纪录片工作室<small>纪录片创作</small></div>
+        <div class="partner">光影教育<small>创作者培训</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">帮助中心</span>
+          <h2>关于<span>全线观看免费电影</span>的常见问题</h2>
+          <p>以下问题由社区高频反馈整理，点击标题可展开查看。</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>电影天堂的「全线观看免费电影」具体指什么？</summary>
+          <p>指平台内容库中的公开影片与原创作品，用户注册后可直接在线播放，无需额外付费。部分联合出品内容会在片头标注合作方信息，但不影响观看。</p>
+        </details>
+        <details>
+          <summary>观看时会不会有中间插入的广告？</summary>
+          <p>我们采用片头简短品牌提示的方式，正片播放过程中不插入中断式广告，以保证纪录长片与剧情短片的观看连续性。</p>
+        </details>
+        <details>
+          <summary>我上传的作品会被如何处理，版权归谁？</summary>
+          <p>创作者保留作品版权，平台获得展示与推广授权。上传前需确认拥有完整权利，平台会进行内容审核，通过后进入高清转码与上架流程。</p>
+        </details>
+        <details>
+          <summary>如何参加城市影像挑战赛？</summary>
+          <p>在投稿入口选择「城市影像挑战」，填写创作说明并上传三分钟以内短片即可。作品需为原创，包含城市空间与人的真实记录，报名截止 12 月 28 日。</p>
+        </details>
+        <details>
+          <summary>平台支持哪些清晰度与设备？</summary>
+          <p>提供标清、高清、超清与 4K 档位，支持手机、平板、电脑与电视端自适应播放。弱网环境下会自动降级，建议使用稳定的宽带或 5G 网络。</p>
+        </details>
+        <details>
+          <summary>我可以下载影片离线观看吗？</summary>
+          <p>部分原创与授权内容开放下载到应用内缓存，下载文件仅限平台客户端内播放。具体以影片详情页的「可下载」标识为准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 投稿 CTA ========== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的故事，放进电影的下一帧</h2>
+          <p>无论你拍的是城市、食物、家人还是一段手艺，电影天堂都愿意为它留一个位置。上传作品，加入持续运营的内容社区。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-primary" data-open="upload">立即投稿</button>
+          <button class="btn btn-ghost" data-open="share">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ========== 页脚 ========== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#fff"/></svg>
+          </span>
+          <span class="brand-name">电影天堂<small>DIANYING TIANTANG</small></span>
+        </div>
+        <p>电影天堂官方网站 · 星幕文化传媒有限公司出品。我们专注于全线观看免费电影的高清体验，坚持原创、正版与专业审核，为创作者与观众提供值得信赖的视频平台。</p>
+      </div>
+      <div>
+        <h4>品牌与内容</h4>
+        <ul>
+          <li><a href="#analysis">品牌深度解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#news">企业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与社区</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><button class="author-link" data-open="upload" style="color:inherit">投稿入口</button></li>
+          <li><button class="author-link" data-open="feedback" style="color:inherit">意见反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>电影天堂官方网站 · 版权所有 · 持续运营中</span>
+      <span>沪 ICP 备 2026001234 号 · 网络文化经营许可证 · 广播电视节目制作经营许可证</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l8 8-1.4 1.4L13 7.8V20h-2V7.8l-5.6 5.6L4 12z"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="modal-upload">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="uploadTitle">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="uploadTitle">投稿入口</h3>
+    <p>请填写基本信息，编辑部会在 3 个工作日内回复审核结果。</p>
+    <label for="upName">作品名称</label>
+    <input id="upName" type="text" placeholder="例如：城市夜行 · 第三集">
+    <label for="upContact">联系方式</label>
+    <input id="upContact" type="text" placeholder="邮箱或手机号">
+    <label for="upDesc">作品简介</label>
+    <textarea id="upDesc" rows="3" placeholder="简单介绍拍摄地、时长与创作意图"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary js-submit" style="flex:1">提交作品</button>
+      <button class="btn btn-ghost" data-close>取消</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="modal-author">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="authorTitle">作者档案</h3>
+    <p id="authorDesc">这位创作者长期活跃于电影天堂社区，持续输出原创内容。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" data-close style="flex:1">关注该作者</button>
+      <button class="btn btn-ghost" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="modal-share">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享电影天堂</h3>
+    <p>把喜欢的专题和影片分享给朋友，一起加入内容社区。</p>
+    <div class="share-row">
+      <button class="js-copy">复制链接</button>
+      <button class="js-share-tip" data-tip="已生成微信分享卡片">微信</button>
+      <button class="js-share-tip" data-tip="已生成微博分享文案">微博</button>
+      <button class="js-share-tip" data-tip="已生成 QQ 分享链接">QQ</button>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close style="flex:1">关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="modal-feedback">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="fbTitle">意见反馈</h3>
+    <p>你的建议会被直接送到产品与内容团队。</p>
+    <label for="fbText">反馈内容</label>
+    <textarea id="fbText" rows="4" placeholder="请描述你遇到的问题或建议"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary js-submit" style="flex:1">提交反馈</button>
+      <button class="btn btn-ghost" data-close>取消</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  panel.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 搜索反馈 */
+  var input = document.getElementById('searchInput');
+  var fb = document.getElementById('searchFeedback');
+  var form = document.getElementById('searchForm');
+  form.addEventListener('submit', function(e){ e.preventDefault(); });
+  input.addEventListener('input', function(){
+    var v = input.value.trim();
+    if(!v){ fb.classList.remove('show'); fb.textContent=''; return; }
+    var keys = ['夜色放映厅','二十四帧','夜班公交','一勺一味','镜后','胶片余温','幕后之眼','城市影像挑战','纪野','白露','沈舟','陈晚','林间','周叙'];
+    var hit = keys.filter(function(k){ return k.indexOf(v) !== -1 || v.indexOf(k) !== -1; });
+    fb.classList.add('show');
+    if(hit.length){
+      fb.textContent = '为你找到 ' + hit.length + ' 条相关内容：' + hit.slice(0,4).join('、') + '，按回车查看全部结果。';
+    } else {
+      fb.textContent = '暂未找到「' + v + '」的直接结果，试试「城市」「纪录」「剪辑」等关键词。';
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      toast(on ? '已点赞，感谢支持原创内容' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      toast(on ? '已加入我的收藏' : '已从收藏中移除');
+    });
+  });
+  document.querySelectorAll('.js-like-text').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.textContent.replace(/\D/g,''),10) || 0;
+      if(btn.dataset.on === '1'){
+        btn.dataset.on = '0';
+        btn.textContent = '有用 ' + (n-1);
+      } else {
+        btn.dataset.on = '1';
+        btn.textContent = '有用 ' + (n+1);
+      }
+    });
+  });
+
+  /* 弹窗系统 */
+  var modals = {
+    upload: document.getElementById('modal-upload'),
+    author: document.getElementById('modal-author'),
+    share: document.getElementById('modal-share'),
+    feedback: document.getElementById('modal-feedback')
+  };
+  function openModal(key){
+    Object.keys(modals).forEach(function(k){ modals[k].classList.remove('show'); });
+    if(modals[key]) modals[key].classList.add('show');
+  }
+  function closeAll(){
+    Object.keys(modals).forEach(function(k){ modals[k].classList.remove('show'); });
+  }
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-open');
+      if(key === 'author'){
+        var name = btn.getAttribute('data-name') || '该创作者';
+        document.getElementById('authorTitle').textContent = name + ' · 作者档案';
+        document.getElementById('authorDesc').textContent = name + ' 长期在电影天堂发布原创内容，擅长用真实细节讲述故事，作品多次入选平台专题与首页推荐。';
+      }
+      openModal(key);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeAll);
+  });
+  Object.keys(modals).forEach(function(k){
+    modals[k].addEventListener('click', function(e){
+      if(e.target === modals[k]) closeAll();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAll();
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = '电影天堂 · 全线观看免费电影 · 原创高清影视平台';
+      function done(){ toast('页面信息已复制，可粘贴分享'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('.js-share-tip').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast(btn.getAttribute('data-tip') || '分享内容已准备');
+    });
+  });
+
+  /* 表单提交 */
+  document.querySelectorAll('.js-submit').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('提交成功，编辑部会尽快联系你');
+      closeAll();
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
